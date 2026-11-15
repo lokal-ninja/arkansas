@@ -1,5 +1,5 @@
 ---
 title: "Maverik"
-url: /conway/maverik-dave-ward-drive/
+url: /conway/maverik-oak-street/
 shop: convenience
 ---

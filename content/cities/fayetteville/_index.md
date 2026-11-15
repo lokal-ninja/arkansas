@@ -1,6 +1,6 @@
 ---
 title: Fayetteville
 url: /fayetteville/
-latitude: 36.111
-longitude: -94.143
+latitude: 36.079
+longitude: -94.157
 ---
