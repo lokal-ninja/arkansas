@@ -1,6 +1,6 @@
 ---
 title: Garland
 url: /garland/
-latitude: 33.358
-longitude: -93.711
+latitude: 33.364
+longitude: -93.718
 ---

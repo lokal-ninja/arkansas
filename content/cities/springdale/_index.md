@@ -1,6 +1,6 @@
 ---
 title: Springdale
 url: /springdale/
-latitude: 36.185
-longitude: -94.132
+latitude: 36.179
+longitude: -93.97
 ---
