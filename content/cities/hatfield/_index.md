@@ -1,6 +1,6 @@
 ---
 title: Hatfield
 url: /hatfield/
-latitude: 34.487
+latitude: 34.488
 longitude: -94.377
 ---
